@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:torismmobappproject/Welcom.dart';
+import 'welcom.dart';
 
 void main() {
   runApp(const MyApp());

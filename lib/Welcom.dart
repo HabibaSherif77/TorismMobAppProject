@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'home_bage.dart';
+import 'login.dart';
 
 class WelcomePage extends StatelessWidget {
   const WelcomePage({super.key});
@@ -19,15 +19,11 @@ class WelcomePage extends StatelessWidget {
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
-
             Image.asset(
               "assets/images/GYM_Welcom.jpg",
               height: 250,
-              fit: BoxFit.cover,
             ),
-
             const SizedBox(height: 30),
-
             const Text(
               "Welcome To Egypt Tourism",
               style: TextStyle(
@@ -36,16 +32,12 @@ class WelcomePage extends StatelessWidget {
                 color: Color(0xFF3E2723),
               ),
             ),
-
             const SizedBox(height: 10),
-
             const Text(
               "Discover the beauty of Egypt",
               style: TextStyle(color: Colors.white70),
             ),
-
             const SizedBox(height: 40),
-
             ElevatedButton(
               style: ElevatedButton.styleFrom(
                 backgroundColor: const Color(0xFF7F5539),
@@ -57,7 +49,9 @@ class WelcomePage extends StatelessWidget {
               onPressed: () {
                 Navigator.pushReplacement(
                   context,
-                  MaterialPageRoute(builder: (_) => const HomePage()),
+                  MaterialPageRoute(
+                    builder: (_) => const LoginPage(),
+                  ),
                 );
               },
               child: const Text(
